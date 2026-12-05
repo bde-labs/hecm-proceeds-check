@@ -1,0 +1,20 @@
+{
+  "case_number_date": "2026-12-20",
+  "closing_date": "2027-02-10",
+  "program": "traditional",
+  "rate_type": "adjustable",
+  "appraised_values": ["1500000"],
+  "sales_price": null,
+  "youngest": {"birth_date": "1957-06-20", "role": "borrower"},
+  "index_rate": "4.20",
+  "margin": "1.50",
+  "note_rate": "6.00",
+  "round_expected_rate": true,
+  "tie_rule": "half_up",
+  "mandatory_obligations": {"other_closing_costs": "4000", "lien_payoff": "300000", "purchase_price_due": "0"},
+  "origination_fee": "7000",
+  "set_asides": {"lesa_beyond_year1": "0", "servicing_fee": "0"},
+  "loc_balance": "100000",
+  "loc_months": 12,
+  "stated": {"mca": "1283100", "expected_rate": "5.700", "plf": "0.422", "principal_limit": "527044.50", "imip": "10667.53", "max_origination_fee": "6000", "initial_disbursement_limit": "400000", "loc_after_months": "106000"}
+}

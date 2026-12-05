@@ -1,0 +1,20 @@
+{
+  "case_number_date": "2026-08-03",
+  "closing_date": "2026-10-15",
+  "program": "purchase",
+  "rate_type": "fixed",
+  "appraised_values": ["410000", "400000"],
+  "sales_price": "395000",
+  "youngest": {"birth_date": "1951-12-20", "role": "borrower"},
+  "index_rate": null,
+  "margin": null,
+  "note_rate": "6.00",
+  "round_expected_rate": false,
+  "tie_rule": "half_up",
+  "mandatory_obligations": {"other_closing_costs": "3500", "lien_payoff": "0", "purchase_price_due": "395000"},
+  "origination_fee": "5950",
+  "set_asides": {"lesa_beyond_year1": "0", "servicing_fee": "0"},
+  "loc_balance": null,
+  "loc_months": null,
+  "stated": {"mca": "395000", "expected_rate": "6.000", "plf": "0.443", "principal_limit": "174985", "imip": "7900", "max_origination_fee": "5950", "initial_disbursement_limit": "174985", "loc_after_months": null}
+}
